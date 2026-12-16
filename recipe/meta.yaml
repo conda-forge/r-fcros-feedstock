@@ -3,7 +3,7 @@
 
 package:
   name: r-fcros
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e0679009e19c74dacae4022dd390829d39444a62d11bc29a3e882f5a36f6d6cf
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
